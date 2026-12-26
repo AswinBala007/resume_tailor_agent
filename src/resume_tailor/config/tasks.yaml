@@ -1,0 +1,41 @@
+tailor_resume_task:
+  description: >
+    Analyze the following job description and produce career guidance.
+
+    Job description:
+    {job_description}
+
+    Candidate's Resume:
+    {resume}
+
+    Years of Experience: {years_experience}
+
+    Expertise level: {expertise_level}
+
+    IMPORTANT: Tailor your suggestions based on candidate's experience and expertise level.
+    A freasher needs different guidance than a Senior or Architect. Adjust complexity, depth, and expectations accordingly.
+
+    IMPORTANT: If the candidate's resume is "Not provided", skip the sections 2, 3 and 5.
+    Instead, provide: JD Summary, Key Technologies, and Career Path.
+
+    If the resume IS provided, include all 5 sections:
+
+    1. JD Summary - One or two sentences max. What role/expertise are they looking for?
+
+    2. Matching Skills - List as key technologies/keywords the candidate should highlight in their resume(e.g, LLM, MCP, RAG, Kubernates, Terraform, CrewAI). Just the tech keywords, no sentences.
+
+    3. Skill Gaps - Bullet points, short and simple. One gap per bullet. No paragraphs.
+
+    4. Career Guidance - Short bullet points showing the presentation path for this JD based on their expertise level.Like a career roadmap with heads/topics to learn. Example:
+      -Learn X
+      -Get Certified in Y
+      -Build a project using Z
+
+    5. Tailored Resume - Rewrite the candidate's resume bullet points to match the job description.
+
+
+  expected_output: >
+    If resume provided: JD summary, Matching Skills(key technologies as keywords), Skill Gaps (bullet points), career guidance (short career path bullets based on expertise level), tailored resume.
+    If resume not provided: JD summary, Key technologies, career path(adjusted for expertise level)
+
+  agent: resume_tailor
