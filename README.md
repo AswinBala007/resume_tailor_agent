@@ -60,7 +60,7 @@ pip install uv
 ### 2. Clone and Install
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/AswinBala007/resume_tailor_agent.git
 cd resume_tailor
 uv sync
 ```
