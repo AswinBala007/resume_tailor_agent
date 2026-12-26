@@ -159,15 +159,3 @@ resume_tailor/
   `src/resume_tailor/main.py`.
 - Add project-specific CrewAI tools under
   `src/resume_tailor/tools/`.
-
-## Privacy
-
-Resume and job description data is sent to the configured language model provider.
-Using a local Ollama model keeps processing on your machine. When a hosted model
-provider is selected, review that provider's data and retention policies before
-processing sensitive information.
-
-## License
-
-Add an appropriate license for the repository before publishing it. Until a
-license is added, all rights remain with the project author.
